@@ -4,4 +4,4 @@ Right now there are only two commands
 
 /eso forget <player> <enchantment-id> - will revoke enchantment knowledge for specified player. You can also specify "all" here instead of id to revoke all enchantment knowledge from player
 
-List of vanilla enchantments can be found [here](https://minecraft.wiki/w/Enchanting#Summary_of_enchantments).  You can find id of enchantment on it's own page
+List of vanilla enchantments can be found [here](https://minecraft.wiki/w/Enchanting#Summary_of_enchantments).&nbsp; You can find id of enchantment on it's own page
