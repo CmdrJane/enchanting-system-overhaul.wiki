@@ -1,4 +1,4 @@
 ## Contents
 * [Configuration File](https://github.com/CmdrJane/enchanting-system-overhaul/wiki/Configuration-File)
-* Commands
+* [Commands](https://github.com/CmdrJane/enchanting-system-overhaul/wiki/Commands)
 * Data Structure
