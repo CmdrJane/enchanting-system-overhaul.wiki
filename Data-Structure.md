@@ -14,7 +14,7 @@ __maxLevel__ - control the maximum enchantment level. This setting is per recipe
 
 __levels__ - map of integers to item data. Specifies ingredients required for each enchantment level
 
-__id__ - id of item. Instead of id you can specify tags using "tags#". [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/feather-falling.json)
+__id__ - id of item. Instead of id you can specify tags using "tags#". [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/feather-falling.json). [List of Tags](https://minecraft.wiki/w/Tag#Java_Edition_2)
 
 __amount__ - number of items required
 
