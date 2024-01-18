@@ -14,7 +14,7 @@ maxLevel - control the maximum enchantment level. This setting is per recipe. If
 
 levels - map of integers to item data. Specifies ingredients required for each enchantment level
 
-id - id of item
+id - id of item. Instead of id you can specify tags using "tags#". [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/feather-falling.json)
 
 amount - number of items required
 
