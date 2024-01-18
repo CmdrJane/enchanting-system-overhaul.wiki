@@ -14,7 +14,7 @@ __maxLevel__ - control the maximum enchantment level. This setting is per recipe
 
 __levels__ - map of integers to item data. Specifies ingredients required for each enchantment level
 
-__id__ - id of item. Instead of id you can specify tags using "tags#". [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/feather-falling.json). [List of Tags](https://minecraft.wiki/w/Tag#Java_Edition_2)
+__id__ - id of item. Instead of id you can specify tags using "tags#".&nbsp; [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/feather-falling.json)&nbsp; [List of Tags](https://minecraft.wiki/w/Tag#Java_Edition_2)
 
 __amount__ - number of items required
 
@@ -26,4 +26,4 @@ __remainderAmount__ - amount of remainder items
 
 __remainderTag__ - tag of remainder item
 
-__itemArray__ - allows of specifying multiple item choices for slot. If one of this items will be placed in slot then check will succeed. [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/aqua-affinity.json)
+__itemArray__ - allows of specifying multiple item choices for slot. If one of this items will be placed in slot then check will succeed.&nbsp; [Example](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/src/main/resources/data/enchanting-system-overhaul/ench-recipes/aqua-affinity.json)
