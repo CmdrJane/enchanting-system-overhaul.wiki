@@ -4,6 +4,8 @@ __enableEnchantability__ - if this option is enabled, each item will have differ
 
 __enableDefaultRecipe__ - if this option is enabled all enchantments that dont have defined recipes will use default recipe located in config/eso/default-recipe.json. Default true
 
+__disableDiscoverySystem__ - if disabled you will no longer need to learn enchantments, all of them is gonna be available by default
+
 __maxEnchantmentsOnLootBooks__ - controls how many enchantments should be on randomly generated books in loot chests. Default 2
 
 __maxEnchantmentsOnLootItems__ - controls how many enchantments should be on randomly generated items in loot chests. Default 3
