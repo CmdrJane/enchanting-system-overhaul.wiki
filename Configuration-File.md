@@ -1,5 +1,9 @@
 __maxEnchantments__ - controls how many enchantments are applicable to single item. Default 3
 
+__enableEnchantability_ - if this option is enabled, each item will have different amount of maximum enchantments depending on its material overrides. If some material or item was not configured it max enchantments will be max enchantments value from above. Default true
+
+__enableDefaultRecipe__ - if this option is enabled all enchantments that dont have defined recipes will use default recipe located in config/eso/default-recipe.json. Default true
+
 __maxEnchantmentsOnLootBooks__ - controls how many enchantments should be on randomly generated books in loot chests. Default 2
 
 __maxEnchantmentsOnLootItems__ - controls how many enchantments should be on randomly generated items in loot chests. Default 3
