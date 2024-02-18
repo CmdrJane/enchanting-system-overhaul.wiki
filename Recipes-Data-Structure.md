@@ -10,7 +10,11 @@ Examples can be found [here](https://github.com/CmdrJane/enchanting-system-overh
 
 __enchantment_id__ - id of enchantment for which recipe is intended for
 
-__maxLevel__ - control the maximum enchantment level. This setting is per recipe. If left to 0 it will use default enchantment max level. Word of warning: some vanilla enchantments(most of them) are hardcoded and therefore increasing max level past of what vanilla allows may result in no benefits at best or just break enchantment at worst.
+__maxLevel__ - controls the maximum enchantment level. This setting is per recipe. If left to 0 it will use default enchantment max level. Word of warning: some vanilla enchantments(most of them) are hardcoded and therefore increasing max level past of what vanilla allows may result in no benefits at best or just break enchantment at worst.
+
+__useExpPoints__ - controls whenever this recipe should use xp costs in levels or points. If true points instead of levels will be used. If not presetn will default to false
+
+__xp__ - map of integers to integers. Specifies xp costs for each level of enchantment. If not present  or some enchantment levels does not specify value any xp checks will be defaulted to true
 
 __levels__ - map of integers to item data. Specifies ingredients required for each enchantment level
 
