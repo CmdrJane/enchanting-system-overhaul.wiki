@@ -14,7 +14,7 @@ __maxLevel__ - controls the maximum enchantment level. This setting is per recip
 
 __useExpPoints__ - controls whenever this recipe should use xp costs in levels or points. If true points instead of levels will be used. If not presetn will default to false
 
-__xp__ - map of integers to integers. Specifies xp costs for each level of enchantment. If not present  or some enchantment levels does not specify value any xp checks will be defaulted to true
+__xp__ - map of integers to integers. Specifies xp costs for each level of enchantment. If not present  or some enchantment levels does not specify value any xp checks will be defaulted to true. Example can be found [here](https://github.com/CmdrJane/enchanting-system-overhaul/blob/master/examples/looting.json)
 
 __levels__ - map of integers to item data. Specifies ingredients required for each enchantment level
 
