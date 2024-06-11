@@ -1,4 +1,3 @@
-Right now there are only two commands
 
 /eso learn <player> <enchantment-id> - will discover specified enchantment for specified player. If instead of enchantment id you specify "all" (without quotation marks) it will unlock all enchantments
 
